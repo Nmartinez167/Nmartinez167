@@ -1,28 +1,56 @@
-<h1>Hi, I'm Nelson, an <a href=https://www.linkedin.com/in/nelson-martinez-326a5b272/>I.T Professional</a>☺</h1>
+<h1 align="center">Hi, I'm Nelson, an <a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/">IT Professional</a> 👋</h1>
 
-<h2>👨‍💻 Information Technology Projects:</h2>
-  <b>Microsoft Azure</b>
+<p align="center">
+  Hands-on with cloud infrastructure, networking, help desk ticketing and Active Directory.<br/>
+  Each project below is a documented lab with step-by-step screenshots.
+</p>
 
-  - <b>[ Setting up Azure (Resource Group, Virtual Network, Subnet, Virtual Machines](https://github.com/Nmartinez167/Microsoft-Azure)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Nmartinez167/network-security-/blob/main/README.md)
-- <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation](https://github.com/Nmartinez167/osticket-prereqs)
-  - [osTicket: Post-Installation Configuration](https://github.com/Nmartinez167/post-install-config)
-  - [osTicket: Ticket Lifecycle Examples](https://github.com/Nmartinez167/ticket-lifecycle-)
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/Active_Directory-003366?style=flat-square&logo=microsoft&logoColor=white" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/osTicket-2E7D32?style=flat-square" alt="osTicket" />
+</p>
 
-- <b>Active Directory</b>
-  - [Preparing AD Infrastructure in Azure](https://github.com/Nmartinez167/configure-ad)
-  - [Managing Accounts and Use Cases/Examples](https://github.com/Nmartinez167/ad-practice)
- - [ Deploying Active Directory](https://github.com/Nmartinez167/active-directory-)
+---
 
+## 👨‍💻 Information Technology Projects
 
+```mermaid
+flowchart LR
+    A["☁️ Microsoft Azure"] --> B["🎫 osTicket<br/>Help Desk"] --> C["🏢 Active Directory"]
+```
 
-<h2>🤳Connect with me:</h2>
+### ☁️ Microsoft Azure
 
-[<img align="left" alt="Nelson | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="Nelson | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Nelson | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+- [**Setting Up Azure**](https://github.com/Nmartinez167/Microsoft-Azure): Resource Group, Virtual Network, Subnet and Virtual Machines
+- [**Network Security Groups (NSGs) and Inspecting Network Protocols**](https://github.com/Nmartinez167/network-security-): Wireshark analysis of ICMP, SSH, DHCP, DNS and RDP, plus firewall rules
 
-[twitter]: 
-[instagram]
-[linkedin]: https://www.linkedin.com/in/nelson-martinez-326a5b272
+### 🎫 osTicket (Help Desk Ticketing System)
+
+- [**osTicket: Prerequisites and Installation**](https://github.com/Nmartinez167/osticket-prereqs): Deploying osTicket on an Azure VM with IIS, PHP and MySQL
+- [**osTicket: Post-Installation Configuration**](https://github.com/Nmartinez167/post-install-config): Roles, departments, teams, agents, SLAs and help topics
+- [**osTicket: Ticket Lifecycle Examples**](https://github.com/Nmartinez167/ticket-lifecycle-): Intake, triage, escalation and resolution of a real-world outage scenario
+
+### 🏢 Active Directory
+
+- [**Preparing AD Infrastructure in Azure**](https://github.com/Nmartinez167/configure-ad): Domain Controller and client VMs, static IP and DNS setup
+- [**Managing Accounts and Use Cases/Examples**](https://github.com/Nmartinez167/ad-practice): Account lockouts, password resets, enabling/disabling accounts and security logs
+- [**Deploying Active Directory**](https://github.com/Nmartinez167/active-directory-): Installing AD DS, creating OUs, joining a client to the domain and PowerShell automation
+
+---
+
+## 🤳 Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/nelson-martinez-326a5b272">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Nelson on LinkedIn" />
+  </a>
+  <!-- To add Twitter/X or Instagram, put your profile link in place of YOUR_LINK and remove the comment markers:
+  <a href="YOUR_LINK"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Nelson on X" /></a>
+  <a href="YOUR_LINK"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Nelson on Instagram" /></a>
+  -->
+</p>
