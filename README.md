@@ -40,6 +40,19 @@ flowchart LR
 - [**Preparing AD Infrastructure in Azure**](https://github.com/Nmartinez167/configure-ad): Domain Controller and client VMs, static IP and DNS setup
 - [**Managing Accounts and Use Cases/Examples**](https://github.com/Nmartinez167/ad-practice): Account lockouts, password resets, enabling/disabling accounts and security logs
 - [**Deploying Active Directory**](https://github.com/Nmartinez167/active-directory-): Installing AD DS, creating OUs, joining a client to the domain and PowerShell automation
+# <a href="https://www.linkedin.com/in/joshmadakor/">Josh Madakor</a>'s IT and Cybersecurity Project Portfolio 🔐
+
+I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
+
+
+## ⚠️ Vulnerability Management Projects
+
+- **[Vulnerability Management Program Implementation](https://github.com/joshcybertest/vulnerability-management-program)**
+- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+
+## 🚨 Threat Hunting and Security Operations
+
+- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
 
 ---
 
