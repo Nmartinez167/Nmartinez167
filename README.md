@@ -1,67 +1,72 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=00C853&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Nelson+%F0%9F%91%8B;IT+Support+%26+Cybersecurity;Cloud+%E2%80%A2+Networking+%E2%80%A2+Active+Directory" alt="Hi, I'm Nelson" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=00C853&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Nelson+%F0%9F%91%8B;IT+%26+Cybersecurity+Professional;Cloud+%E2%80%A2+Networking+%E2%80%A2+Active+Directory" alt="Hi, I'm Nelson, an IT and cybersecurity professional" />
 
-**IT Professional** · Hands-on with cloud infrastructure, networking, help desk ticketing and Active Directory.<br/>
-Each project below is a documented lab with step-by-step screenshots.
+### IT & Cybersecurity Professional
+
+I build labs that mirror real IT and security work: scanning for vulnerabilities, hardening Windows servers,<br/>
+running Active Directory and working help desk tickets. Then I document what I did and how I checked it.
 
 <a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Nmartinez167"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
 ---
 
-## 🛠️ Tools & Technologies
+## ⭐ Featured Project: 90 Vulnerabilities Down to 3
+
+**[Vulnerability Management Program](https://github.com/Nmartinez167/vulnerability-management-program)** · I scanned a Windows Server with Tenable, fixed what I found and rescanned to confirm the results.
+
+| Severity | First scan | Final scan |
+| :-- | :-: | :-: |
+| 🔴 Critical | 58 | **0** |
+| 🟠 High | 16 | **0** |
+| 🟡 Medium | 14 | **2** |
+| 🟢 Low | 2 | **1** |
+| **Total** | **90** | **3 (97% fewer)** |
+
+**My favorite catch:** the Guest account was a local administrator. Tenable only listed it as informational, but I treated it as the top risk, removed its admin rights and disabled it.
+
+---
+
+## 🧠 What I Can Do
+
+| Area | Skills | See It |
+| :-- | :-- | :-: |
+| 🔐 **Security** | Vulnerability scanning with Tenable, remediation, Windows hardening (SMB signing, NLA, NTLMv2) | [Lab](https://github.com/Nmartinez167/vulnerability-management-program) |
+| 🏢 **Identity** | Active Directory, OUs, domain joins, account lockouts and password resets | [Lab](https://github.com/Nmartinez167/ad-practice) |
+| 🎫 **Help desk** | Ticket intake, triage, SLAs, escalation and resolution in osTicket | [Lab](https://github.com/Nmartinez167/ticket-lifecycle-) |
+| 🌐 **Networking** | Traffic analysis in Wireshark (ICMP, SSH, DHCP, DNS, RDP) and firewall rules | [Lab](https://github.com/Nmartinez167/network-security-) |
+| ☁️ **Cloud** | Azure virtual machines, virtual networks and network security groups | [Lab](https://github.com/Nmartinez167/Microsoft-Azure) |
+| ⚙️ **Scripting** | PowerShell and Command Prompt fixes, each with a command to verify it worked | [Lab](https://github.com/Nmartinez167/programmatic-vulnerability-remediations) |
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Tenable-00A5B5?style=for-the-badge" alt="Tenable" />
 <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
 <img src="https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
 <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <br/>
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/osTicket-2E7D32?style=for-the-badge&logo=ticktick&logoColor=white" alt="osTicket" />
 
 </div>
 
 ---
 
-## 🗺️ Lab Roadmap
-
-```mermaid
-flowchart LR
-    A["☁️ Microsoft Azure<br/><sub>VMs · VNets · NSGs</sub>"] --> B["🎫 osTicket<br/><sub>Help Desk</sub>"] --> C["🏢 Active Directory<br/><sub>Users · OUs · GPO</sub>"] --> D["🔐 Cybersecurity<br/><sub>Vuln Mgmt · Threat Hunting</sub>"]
-    classDef step fill:#0d1117,stroke:#00c853,stroke-width:2px,color:#ffffff;
-    class A,B,C,D step;
-```
-
----
-
 ## 🔐 Cybersecurity Projects
 
-Hands-on labs in vulnerability management and threat detection, focused on finding, fixing and investigating security issues the way a security operations team would.
-
-### ⚠️ Vulnerability Management
-
 | Project | What I Did |
 | :-- | :-- |
-| 📋 [**Vulnerability Management Program Implementation**](https://github.com/Nmartinez167/vulnerability-management-program) | Built a vulnerability management program from policy through scanning and remediation |
-| 🤖 [**Programmatic Vulnerability Remediations**](https://github.com/Nmartinez167/programmatic-vulnerability-remediations) | Automated fixes for common vulnerabilities with PowerShell, Bash and shell commands |
-
-### 🚨 Threat Hunting & Security Operations
-
-| Project | What I Did |
-| :-- | :-- |
-| 🕵️ [**Threat Hunting Scenario: Tor Browser Usage**](https://github.com/Nmartinez167/threat-hunting-scenario-tor) | Investigated unauthorized Tor Browser activity on an endpoint and documented the findings |
+| 📋 [**Vulnerability Management Program**](https://github.com/Nmartinez167/vulnerability-management-program) | Took a Windows Server from 90 findings to 3 through scanning, remediation and rescanning |
+| 🤖 [**Programmatic Vulnerability Remediations**](https://github.com/Nmartinez167/programmatic-vulnerability-remediations) | Wrote PowerShell and Command Prompt fixes for common vulnerabilities |
+| 🕵️ [**Threat Hunt: Tor Browser Usage**](https://github.com/Nmartinez167/threat-hunting-scenario-tor) | 🚧 *In progress:* hunting for unauthorized Tor use with Microsoft Defender for Endpoint and KQL |
 
 ---
 
-## 👨‍💻 Information Technology Projects
-
-### 🏢 Active Directory
+## 🏢 Active Directory
 
 | Project | What I Did |
 | :-- | :-- |
@@ -69,15 +74,15 @@ Hands-on labs in vulnerability management and threat detection, focused on findi
 | 🚀 [**Deploying Active Directory**](https://github.com/Nmartinez167/active-directory-) | Installed AD DS, created OUs, joined a client to the domain and automated with PowerShell |
 | 👥 [**Managing Accounts & Use Cases**](https://github.com/Nmartinez167/ad-practice) | Handled account lockouts, password resets, enabling/disabling accounts and security logs |
 
-### 🎫 osTicket: Help Desk Ticketing System
+## 🎫 osTicket: Help Desk Ticketing System
 
 | Project | What I Did |
 | :-- | :-- |
 | 📦 [**Prerequisites & Installation**](https://github.com/Nmartinez167/osticket-prereqs) | Deployed osTicket on an Azure VM with IIS, PHP and MySQL |
 | ⚙️ [**Post-Installation Configuration**](https://github.com/Nmartinez167/post-install-config) | Set up roles, departments, teams, agents, SLAs and help topics |
-| 🔄 [**Ticket Lifecycle Examples**](https://github.com/Nmartinez167/ticket-lifecycle-) | Worked intake, triage, escalation and resolution of a real-world outage scenario |
+| 🔄 [**Ticket Lifecycle Examples**](https://github.com/Nmartinez167/ticket-lifecycle-) | Worked intake, triage, escalation and resolution of a simulated banking outage |
 
-### ☁️ Microsoft Azure
+## ☁️ Microsoft Azure
 
 | Project | What I Did |
 | :-- | :-- |
@@ -86,21 +91,12 @@ Hands-on labs in vulnerability management and threat detection, focused on findi
 
 ---
 
-## 🤳 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Nelson on LinkedIn" />
-  </a>
-  <!-- To add X or Instagram, replace YOUR_LINK with your profile link and remove these comment markers:
-  <a href="YOUR_LINK"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Nelson on X" /></a>
-  <a href="YOUR_LINK"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Nelson on Instagram" /></a>
-  -->
-</p>
-
 <div align="center">
 
-<sub>⭐ Thanks for stopping by! Feel free to explore any of the labs above.</sub>
+### 🤝 Let's Connect
+
+I'm open to roles in IT support and cybersecurity, and I'm happy to walk you through any of these labs.
+
+<a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message Nelson on LinkedIn" /></a>
 
 </div>
-
