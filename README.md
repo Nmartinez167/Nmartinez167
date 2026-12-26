@@ -40,33 +40,6 @@ flowchart LR
 
 ---
 
-## 👨‍💻 Information Technology Projects
-
-### ☁️ Microsoft Azure
-
-| Project | What I Did |
-| :-- | :-- |
-| 🔧 [**Setting Up Azure**](https://github.com/Nmartinez167/Microsoft-Azure) | Built a Resource Group, Virtual Network, Subnet and Virtual Machines |
-| 🛡️ [**Network Security Groups & Network Protocols**](https://github.com/Nmartinez167/network-security-) | Analyzed ICMP, SSH, DHCP, DNS and RDP traffic in Wireshark and configured firewall rules |
-
-### 🎫 osTicket: Help Desk Ticketing System
-
-| Project | What I Did |
-| :-- | :-- |
-| 📦 [**Prerequisites & Installation**](https://github.com/Nmartinez167/osticket-prereqs) | Deployed osTicket on an Azure VM with IIS, PHP and MySQL |
-| ⚙️ [**Post-Installation Configuration**](https://github.com/Nmartinez167/post-install-config) | Set up roles, departments, teams, agents, SLAs and help topics |
-| 🔄 [**Ticket Lifecycle Examples**](https://github.com/Nmartinez167/ticket-lifecycle-) | Worked intake, triage, escalation and resolution of a real-world outage scenario |
-
-### 🏢 Active Directory
-
-| Project | What I Did |
-| :-- | :-- |
-| 🏗️ [**Preparing AD Infrastructure in Azure**](https://github.com/Nmartinez167/configure-ad) | Deployed Domain Controller and client VMs, set a static IP and configured DNS |
-| 🚀 [**Deploying Active Directory**](https://github.com/Nmartinez167/active-directory-) | Installed AD DS, created OUs, joined a client to the domain and automated with PowerShell |
-| 👥 [**Managing Accounts & Use Cases**](https://github.com/Nmartinez167/ad-practice) | Handled account lockouts, password resets, enabling/disabling accounts and security logs |
-
----
-
 ## 🔐 Cybersecurity Projects
 
 Hands-on labs in vulnerability management and threat detection, focused on finding, fixing and investigating security issues the way a security operations team would.
@@ -83,6 +56,33 @@ Hands-on labs in vulnerability management and threat detection, focused on findi
 | Project | What I Did |
 | :-- | :-- |
 | 🕵️ [**Threat Hunting Scenario: Tor Browser Usage**](https://github.com/Nmartinez167/threat-hunting-scenario-tor) | Investigated unauthorized Tor Browser activity on an endpoint and documented the findings |
+
+---
+
+## 👨‍💻 Information Technology Projects
+
+### 🏢 Active Directory
+
+| Project | What I Did |
+| :-- | :-- |
+| 🏗️ [**Preparing AD Infrastructure in Azure**](https://github.com/Nmartinez167/configure-ad) | Deployed Domain Controller and client VMs, set a static IP and configured DNS |
+| 🚀 [**Deploying Active Directory**](https://github.com/Nmartinez167/active-directory-) | Installed AD DS, created OUs, joined a client to the domain and automated with PowerShell |
+| 👥 [**Managing Accounts & Use Cases**](https://github.com/Nmartinez167/ad-practice) | Handled account lockouts, password resets, enabling/disabling accounts and security logs |
+
+### 🎫 osTicket: Help Desk Ticketing System
+
+| Project | What I Did |
+| :-- | :-- |
+| 📦 [**Prerequisites & Installation**](https://github.com/Nmartinez167/osticket-prereqs) | Deployed osTicket on an Azure VM with IIS, PHP and MySQL |
+| ⚙️ [**Post-Installation Configuration**](https://github.com/Nmartinez167/post-install-config) | Set up roles, departments, teams, agents, SLAs and help topics |
+| 🔄 [**Ticket Lifecycle Examples**](https://github.com/Nmartinez167/ticket-lifecycle-) | Worked intake, triage, escalation and resolution of a real-world outage scenario |
+
+### ☁️ Microsoft Azure
+
+| Project | What I Did |
+| :-- | :-- |
+| 🔧 [**Setting Up Azure**](https://github.com/Nmartinez167/Microsoft-Azure) | Built a Resource Group, Virtual Network, Subnet and Virtual Machines |
+| 🛡️ [**Network Security Groups & Network Protocols**](https://github.com/Nmartinez167/network-security-) | Analyzed ICMP, SSH, DHCP, DNS and RDP traffic in Wireshark and configured firewall rules |
 
 ---
 
