@@ -13,32 +13,7 @@ running Active Directory and working help desk tickets. Then I document what I d
 
 ---
 
-## ⭐ Featured Project: 90 Vulnerabilities Down to 3
-
-**[Vulnerability Management Program](https://github.com/Nmartinez167/vulnerability-management-program)** · I scanned a Windows Server with Tenable, fixed what I found and rescanned to confirm the results.
-
-| Severity | First scan | Final scan |
-| :-- | :-: | :-: |
-| 🔴 Critical | 58 | **0** |
-| 🟠 High | 16 | **0** |
-| 🟡 Medium | 14 | **2** |
-| 🟢 Low | 2 | **1** |
-| **Total** | **90** | **3 (97% fewer)** |
-
-**My favorite catch:** the Guest account was a local administrator. Tenable only listed it as informational, but I treated it as the top risk, removed its admin rights and disabled it.
-
----
-
-## 🧠 What I Can Do
-
-| Area | Skills | See It |
-| :-- | :-- | :-: |
-| 🔐 **Security** | Vulnerability scanning with Tenable, remediation, Windows hardening (SMB signing, NLA, NTLMv2) | [Lab](https://github.com/Nmartinez167/vulnerability-management-program) |
-| 🏢 **Identity** | Active Directory, OUs, domain joins, account lockouts and password resets | [Lab](https://github.com/Nmartinez167/ad-practice) |
-| 🎫 **Help desk** | Ticket intake, triage, SLAs, escalation and resolution in osTicket | [Lab](https://github.com/Nmartinez167/ticket-lifecycle-) |
-| 🌐 **Networking** | Traffic analysis in Wireshark (ICMP, SSH, DHCP, DNS, RDP) and firewall rules | [Lab](https://github.com/Nmartinez167/network-security-) |
-| ☁️ **Cloud** | Azure virtual machines, virtual networks and network security groups | [Lab](https://github.com/Nmartinez167/Microsoft-Azure) |
-| ⚙️ **Scripting** | PowerShell and Command Prompt fixes, each with a command to verify it worked | [Lab](https://github.com/Nmartinez167/programmatic-vulnerability-remediations) |
+## 🛠️ Tools & Technologies
 
 <div align="center">
 
