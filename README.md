@@ -7,7 +7,7 @@
 I build labs that mirror real IT and security work: scanning for vulnerabilities, hardening Windows servers,<br/>
 running Active Directory and working help desk tickets. Then I document what I did and how I checked it.
 
-<a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/"><img src="badges/linkedin.svg" alt="LinkedIn" /></a>
 
 </div>
 
@@ -17,15 +17,15 @@ running Active Directory and working help desk tickets. Then I document what I d
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Tenable-00A5B5?style=for-the-badge" alt="Tenable" />
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-<img src="https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
-<img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
+<img src="badges/tenable.svg" alt="Tenable" />
+<img src="badges/microsoft-azure.svg" alt="Microsoft Azure" />
+<img src="badges/active-directory.svg" alt="Active Directory" />
+<img src="badges/windows-server.svg" alt="Windows Server" />
 <br/>
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/osTicket-2E7D32?style=for-the-badge&logo=ticktick&logoColor=white" alt="osTicket" />
+<img src="badges/powershell.svg" alt="PowerShell" />
+<img src="badges/wireshark.svg" alt="Wireshark" />
+<img src="badges/linux.svg" alt="Linux" />
+<img src="badges/osticket.svg" alt="osTicket" />
 
 </div>
 
@@ -73,6 +73,6 @@ running Active Directory and working help desk tickets. Then I document what I d
 
 I'm open to roles in IT support and cybersecurity, and I'm happy to walk you through any of these labs.
 
-<a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message Nelson on LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/nelson-martinez-326a5b272/"><img src="badges/message-me-on-linkedin.svg" alt="Message Nelson on LinkedIn" /></a>
 
 </div>
