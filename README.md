@@ -38,7 +38,7 @@ running Active Directory and working help desk tickets. Then I document what I d
 | 📋 [**Vulnerability Management Program**](https://github.com/Nmartinez167/vulnerability-management-program) | Took a Windows Server from 90 findings to 3 through scanning, remediation and rescanning |
 | 🔒 [**VM Isolation with Microsoft Defender**](https://github.com/Nmartinez167/defender-vm-isolation) | Onboarded a VM to Defender for Endpoint, isolated it from the network and proved it with a live ping |
 | 🤖 [**Programmatic Vulnerability Remediations**](https://github.com/Nmartinez167/programmatic-vulnerability-remediations) | Wrote PowerShell and Command Prompt fixes for common vulnerabilities |
-| 🕵️ [**Threat Hunt: Tor Browser Usage**](https://github.com/Nmartinez167/threat-hunting-scenario-tor) | 🚧 *In progress:* hunting for unauthorized Tor use with Microsoft Defender for Endpoint and KQL |
+| 🕵️ [**Threat Hunt: Tor Browser Usage**](https://github.com/Nmartinez167/threat-hunting-scenario-tor) | Traced Tor Browser from download to network connection with Microsoft Defender for Endpoint and KQL |
 
 ---
 
